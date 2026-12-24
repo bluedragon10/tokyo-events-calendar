@@ -1,0 +1,1787 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tokyo Events, Illuminations, Markets, Concerts &amp; Stage — December 2026</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --background: #f8fafc;
+      --content: #f1f5f9;
+      --card: #ffffff;
+      --border: #e2e8f0;
+      --foreground: #0f172a;
+      --muted-foreground: #475569;
+      --primary: #e11d48;
+      --primary-foreground: #ffffff;
+      --secondary: #e2e8f0;
+      --secondary-foreground: #0f172a;
+      --accent: #d97706;
+      --link: #2563eb;
+      --chart-1: #0ea5e9;
+      --chart-2: #10b981;
+      --chart-3: #f59e0b;
+      --chart-4: #ec4899;
+      --chart-5: #8b5cf6;
+      --chart-6: #ef4444;
+      --chart-7: #2563eb;
+      --chart-8: #f97316;
+      --chart-9: #14b8a6;
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: #0b1120;
+        --content: #111827;
+        --card: #1e293b;
+        --border: #334155;
+        --foreground: #f8fafc;
+        --muted-foreground: #94a3b8;
+        --primary: #f43f5e;
+        --primary-foreground: #ffffff;
+        --secondary: #334155;
+        --secondary-foreground: #f8fafc;
+        --accent: #fbbf24;
+        --link: #60a5fa;
+        --chart-1: #38bdf8;
+        --chart-2: #34d399;
+        --chart-3: #fbbf24;
+        --chart-4: #f472b6;
+        --chart-5: #a78bfa;
+        --chart-6: #f87171;
+        --chart-7: #60a5fa;
+        --chart-8: #fb923c;
+        --chart-9: #2dd4bf;
+      }
+    }
+    .cal-cell {
+      min-height: 86px;
+    }
+    @media (max-width: 639px) {
+      .cal-cell {
+        min-height: 54px;
+      }
+    }
+    .dot-illumination { background-color: var(--chart-1); }
+    .dot-shrine { background-color: var(--chart-2); }
+    .dot-nye { background-color: var(--chart-3); }
+    .dot-popup { background-color: var(--chart-4); }
+    .dot-concert { background-color: var(--chart-5); }
+    .dot-stage { background-color: var(--chart-6); }
+    .dot-gaming { background-color: var(--chart-7); }
+    .dot-anime { background-color: var(--chart-8); }
+    .dot-disney { background-color: var(--chart-9); }
+    .badge-illumination {
+      border-left: 3px solid var(--chart-1);
+      background-color: color-mix(in srgb, var(--chart-1) 14%, transparent);
+    }
+    .badge-shrine {
+      border-left: 3px solid var(--chart-2);
+      background-color: color-mix(in srgb, var(--chart-2) 14%, transparent);
+    }
+    .badge-nye {
+      border-left: 3px solid var(--chart-3);
+      background-color: color-mix(in srgb, var(--chart-3) 14%, transparent);
+    }
+    .badge-popup {
+      border-left: 3px solid var(--chart-4);
+      background-color: color-mix(in srgb, var(--chart-4) 14%, transparent);
+    }
+    .badge-concert {
+      border-left: 3px solid var(--chart-5);
+      background-color: color-mix(in srgb, var(--chart-5) 14%, transparent);
+    }
+    .badge-stage {
+      border-left: 3px solid var(--chart-6);
+      background-color: color-mix(in srgb, var(--chart-6) 14%, transparent);
+    }
+    .badge-gaming {
+      border-left: 3px solid var(--chart-7);
+      background-color: color-mix(in srgb, var(--chart-7) 14%, transparent);
+    }
+    .badge-anime {
+      border-left: 3px solid var(--chart-8);
+      background-color: color-mix(in srgb, var(--chart-8) 14%, transparent);
+    }
+    .badge-disney {
+      border-left: 3px solid var(--chart-9);
+      background-color: color-mix(in srgb, var(--chart-9) 14%, transparent);
+    }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased m-0 p-0">
+  <div class="max-w-6xl mx-auto px-3 sm:px-6 py-4 sm:py-6 space-y-4 min-w-0">
+
+    <!-- Header -->
+    <header class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+      <div class="min-w-0">
+        <div class="flex flex-wrap items-center gap-2">
+          <h1 class="text-lg sm:text-xl font-semibold tracking-tight text-[var(--foreground)]">
+            Tokyo Events, Illuminations, Markets &amp; Shows
+          </h1>
+          <span class="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium bg-[var(--secondary)] text-[var(--secondary-foreground)] border border-[var(--border)]">
+            December 2026
+          </span>
+        </div>
+        <p class="text-xs sm:text-sm text-[var(--muted-foreground)] mt-1">
+          Free Tokyo winter illuminations, shrine markets, pop-ups, Comiket, Daiku concerts, Kabuki &amp; stage shows, and New Year’s Eve temple bells.
+        </p>
+      </div>
+      <div class="flex flex-wrap items-center gap-2 shrink-0">
+        <div class="inline-flex rounded-lg border border-[var(--border)] bg-[var(--content)] p-0.5 text-xs">
+          <button id="btnViewCal" type="button" class="px-3 py-1.5 rounded-md font-medium transition-colors cursor-pointer">
+            Month Grid
+          </button>
+          <button id="btnViewAgenda" type="button" class="px-3 py-1.5 rounded-md font-medium transition-colors cursor-pointer">
+            Agenda
+          </button>
+        </div>
+        <button id="btnExportAll" type="button" class="px-3 py-1.5 rounded-lg text-xs font-medium bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90 transition-opacity cursor-pointer">
+          Export .ics
+        </button>
+      </div>
+    </header>
+
+    <!-- Controls Bar -->
+    <section class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3 sm:p-4 flex flex-col md:flex-row md:items-center justify-between gap-3">
+      <!-- Category Filters -->
+      <div class="flex items-center gap-1.5 overflow-x-auto whitespace-nowrap pb-1 md:pb-0 text-xs" role="group" aria-label="Filter by category">
+        <button data-cat="all" class="cat-btn px-3 py-1.5 rounded-full border font-medium transition-colors cursor-pointer">
+          All Events
+        </button>
+        <button data-cat="illumination" class="cat-btn px-3 py-1.5 rounded-full border font-medium transition-colors cursor-pointer inline-flex items-center gap-1.5">
+          <span class="w-2 h-2 rounded-full dot-illumination inline-block"></span>
+          Illuminations
+        </button>
+        <button data-cat="shrine" class="cat-btn px-3 py-1.5 rounded-full border font-medium transition-colors cursor-pointer inline-flex items-center gap-1.5">
+          <span class="w-2 h-2 rounded-full dot-shrine inline-block"></span>
+          Shrines &amp; Culture
+        </button>
+        <button data-cat="popup" class="cat-btn px-3 py-1.5 rounded-full border font-medium transition-colors cursor-pointer inline-flex items-center gap-1.5">
+          <span class="w-2 h-2 rounded-full dot-popup inline-block"></span>
+          Pop-Ups &amp; Markets
+        </button>
+        <button data-cat="concert" class="cat-btn px-3 py-1.5 rounded-full border font-medium transition-colors cursor-pointer inline-flex items-center gap-1.5">
+          <span class="w-2 h-2 rounded-full dot-concert inline-block"></span>
+          Concerts &amp; Music
+        </button>
+        <button data-cat="stage" class="cat-btn px-3 py-1.5 rounded-full border font-medium transition-colors cursor-pointer inline-flex items-center gap-1.5">
+          <span class="w-2 h-2 rounded-full dot-stage inline-block"></span>
+          Stage &amp; Kabuki
+        </button>
+        <button data-cat="nye" class="cat-btn px-3 py-1.5 rounded-full border font-medium transition-colors cursor-pointer inline-flex items-center gap-1.5">
+          <span class="w-2 h-2 rounded-full dot-nye inline-block"></span>
+          NYE &amp; Hatsumode
+        </button>
+        <button data-cat="gaming" class="cat-btn px-3 py-1.5 rounded-full border font-medium transition-colors cursor-pointer inline-flex items-center gap-1.5">
+          <span class="w-2 h-2 rounded-full dot-gaming inline-block"></span>
+          Red Bull Sphere
+        </button>
+        <button data-cat="anime" class="cat-btn px-3 py-1.5 rounded-full border font-medium transition-colors cursor-pointer inline-flex items-center gap-1.5">
+          <span class="w-2 h-2 rounded-full dot-anime inline-block"></span>
+          Anime &amp; Exhibits
+        </button>
+        <button data-cat="disney" class="cat-btn px-3 py-1.5 rounded-full border font-medium transition-colors cursor-pointer inline-flex items-center gap-1.5">
+          <span class="w-2 h-2 rounded-full dot-disney inline-block"></span>
+          Tokyo Disney
+        </button>
+      </div>
+
+      <!-- Toggles + Area + Today Jump -->
+      <div class="flex flex-wrap items-center justify-between md:justify-end gap-2.5 text-xs">
+        <div class="inline-flex rounded-lg border border-[var(--border)] bg-[var(--content)] p-0.5" role="group" aria-label="Filter by area">
+          <button data-area="all" type="button" class="area-btn px-2.5 py-1 rounded-md font-medium transition-colors cursor-pointer">All Tokyo</button>
+          <button data-area="central" type="button" class="area-btn px-2.5 py-1 rounded-md font-medium transition-colors cursor-pointer">Shibuya / Shinjuku</button>
+          <button data-area="beyond" type="button" class="area-btn px-2.5 py-1 rounded-md font-medium transition-colors cursor-pointer">Beyond Center</button>
+        </div>
+        <label class="inline-flex items-center gap-1.5 text-[var(--muted-foreground)] cursor-pointer select-none">
+          <input id="toggleFreeOnly" type="checkbox" class="accent-[var(--primary)] w-3.5 h-3.5 cursor-pointer" />
+          <span>Free only</span>
+        </label>
+        <label class="inline-flex items-center gap-1.5 text-[var(--muted-foreground)] cursor-pointer select-none">
+          <input id="toggleRecurring" type="checkbox" checked class="accent-[var(--primary)] w-3.5 h-3.5 cursor-pointer" />
+          <span>Show daily recurring</span>
+        </label>
+        <button id="btnToday" type="button" class="px-2.5 py-1 rounded-md border border-[var(--border)] text-[var(--foreground)] hover:bg-[var(--secondary)] transition-colors cursor-pointer">
+          Jump to Today
+        </button>
+      </div>
+    </section>
+
+    <!-- Main Content -->
+    <div id="calendarView" class="space-y-4">
+      <!-- Month Grid -->
+      <div class="w-full bg-[var(--card)] border border-[var(--border)] rounded-xl overflow-hidden min-w-0">
+        <div class="px-4 py-3 border-b border-[var(--border)] flex flex-wrap items-center justify-between gap-2">
+          <h2 class="text-sm sm:text-base font-semibold text-[var(--foreground)]">December 2026 (JST / UTC+9)</h2>
+          <div class="flex flex-wrap items-center gap-2.5 text-xs text-[var(--muted-foreground)]">
+            <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full dot-illumination"></span>Lights</span>
+            <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full dot-shrine"></span>Culture</span>
+            <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full dot-popup"></span>Markets</span>
+            <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full dot-concert"></span>Concerts</span>
+            <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full dot-stage"></span>Stage</span>
+            <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full dot-nye"></span>NYE</span>
+            <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full dot-gaming"></span>Red Bull</span>
+            <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full dot-anime"></span>Anime</span>
+            <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full dot-disney"></span>Disney</span>
+          </div>
+        </div>
+
+        <!-- Weekday Header -->
+        <div class="grid grid-cols-7 border-b border-[var(--border)] bg-[var(--content)] text-center text-xs font-medium text-[var(--muted-foreground)] py-2">
+          <div>Sun</div>
+          <div>Mon</div>
+          <div>Tue</div>
+          <div>Wed</div>
+          <div>Thu</div>
+          <div>Fri</div>
+          <div>Sat</div>
+        </div>
+
+        <!-- Days Grid -->
+        <div id="daysGrid" class="grid grid-cols-7 divide-x divide-y divide-[var(--border)]"></div>
+      </div>
+
+      <!-- Selected Day Detail Panel (always underneath calendar) -->
+      <aside class="w-full bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3 min-w-0">
+        <div class="flex items-start justify-between gap-2 pb-2 border-b border-[var(--border)]">
+          <div>
+            <div id="selectedDateLabel" class="text-sm sm:text-base font-semibold text-[var(--foreground)]"></div>
+            <div id="selectedDateSub" class="text-xs text-[var(--muted-foreground)] mt-0.5"></div>
+          </div>
+          <span id="todayBadge" class="hidden px-2 py-0.5 rounded-full text-xs font-medium bg-[var(--primary)] text-[var(--primary-foreground)]">
+            Today
+          </span>
+        </div>
+
+        <div id="dayEventsList" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3"></div>
+
+        <!-- Quick Key Dates Jump -->
+        <div class="pt-3 border-t border-[var(--border)]">
+          <div class="text-xs font-medium text-[var(--muted-foreground)] mb-2">Featured Special Dates</div>
+          <div id="quickDates" class="flex flex-wrap gap-1.5 text-xs"></div>
+        </div>
+      </aside>
+    </div>
+
+    <!-- Agenda View -->
+    <div id="agendaView" class="hidden space-y-3">
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4">
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-3 mb-3 border-b border-[var(--border)]">
+          <h2 class="text-sm sm:text-base font-semibold text-[var(--foreground)]">Chronological Schedule</h2>
+          <span id="agendaCount" class="text-xs text-[var(--muted-foreground)]"></span>
+        </div>
+        <div id="agendaList" class="space-y-3"></div>
+      </div>
+    </div>
+
+    <!-- Footer Notes -->
+    <footer class="text-xs text-[var(--muted-foreground)] px-1 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+      <span>Street illuminations, shrine markets &amp; Joya no Kane temple bells are Free; select concerts, Kabuki, teamLab &amp; Christmas markets require tickets. All times in Japan Standard Time (JST).</span>
+      <a href="https://www.gotokyo.org/en/see-and-do/events/index.html" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] hover:underline shrink-0">
+        Official GO TOKYO Events &rarr;
+      </a>
+    </footer>
+  </div>
+
+  <script>
+    const _now = new Date();
+    const TODAY_DAY = (_now.getFullYear() === 2026 && _now.getMonth() === 11) ? _now.getDate() : 24;
+    const YEAR = 2026;
+    const MONTH = 11; // 0-indexed: 11 = December
+
+    const CAT_META = {
+      illumination: { label: 'Illuminations', dot: 'dot-illumination', badge: 'badge-illumination' },
+      shrine:       { label: 'Shrines & Culture', dot: 'dot-shrine', badge: 'badge-shrine' },
+      popup:        { label: 'Pop-Ups & Markets', dot: 'dot-popup', badge: 'badge-popup' },
+      concert:      { label: 'Concerts & Music', dot: 'dot-concert', badge: 'badge-concert' },
+      stage:        { label: 'Stage & Kabuki', dot: 'dot-stage', badge: 'badge-stage' },
+      nye:          { label: 'NYE & Hatsumode', dot: 'dot-nye', badge: 'badge-nye' },
+      gaming:       { label: 'Red Bull Sphere', dot: 'dot-gaming', badge: 'badge-gaming' },
+      anime:        { label: 'Anime & Exhibits', dot: 'dot-anime', badge: 'badge-anime' },
+      disney:       { label: 'Tokyo Disney', dot: 'dot-disney', badge: 'badge-disney' },
+    };
+
+    const SPECIAL_DAYS = [
+      { day: 5,  label: 'Dec 5 · Odaiba Fireworks' },
+      { day: 12, label: 'Dec 12 · Yu-Gi-Oh! Art Works' },
+      { day: 15, label: 'Dec 15 · Setagaya Boroichi' },
+      { day: 17, label: 'Dec 17 · Senso-ji Hagoita' },
+      { day: 21, label: 'Dec 21 · Winter Solstice' },
+      { day: 24, label: 'Dec 24 · Xmas Eve Lights' },
+      { day: 25, label: 'Dec 25 · Jujutsu Kaisen展' },
+      { day: 26, label: 'Dec 26 · ZETA Arena (Red Bull)' },
+      { day: 29, label: 'Dec 29 · Comiket Day 1' },
+      { day: 31, label: 'Dec 31 · Joya no Kane' },
+    ];
+
+    function sortFreeFirst(a, b) {
+      const aPaid = a.isFree === false ? 1 : 0;
+      const bPaid = b.isFree === false ? 1 : 0;
+      if (aPaid !== bPaid) return aPaid - bPaid;
+      return Number(a.recurring) - Number(b.recurring);
+    }
+
+    const EVENTS = [
+      // ===================== WINTER ILLUMINATIONS =====================
+      {
+        id: 'shibuya-blue-cave',
+        short: 'Shibuya Blue Cave',
+        title: 'Ao no Dokutsu (Blue Cave Shibuya Illumination)',
+        category: 'illumination',
+        area: 'central',
+        isFree: true,
+        recurring: true,
+        days: Array.from({ length: 25 }, (_, i) => i + 1),
+        dateLabel: 'Dec 1 – Dec 25, 2026 (Nightly)',
+        time: '5:00 PM – 10:00 PM',
+        startHour: 17, startMin: 0, endHour: 22, endMin: 0,
+        location: 'Shibuya Koen-dori to Yoyogi Park Zelkova Avenue',
+        description: 'Over 600,000 cobalt-blue LEDs transform the ~800m tree-lined avenue from Shibuya into Yoyogi Park into a glowing immersive tunnel with reflective walkway mats.',
+        url: 'https://shibuya-aonodokutsu.jp/'
+      },
+      {
+        id: 'omotesando-illumination',
+        short: 'Omotesando Lights',
+        title: 'Omotesando Hills & Fendi Winter Illumination',
+        category: 'illumination',
+        area: 'central',
+        isFree: true,
+        recurring: true,
+        days: Array.from({ length: 28 }, (_, i) => i + 1),
+        dateLabel: 'Dec 1 – Dec 28, 2026 (Nightly)',
+        time: 'Sunset – 10:00 PM',
+        startHour: 17, startMin: 0, endHour: 22, endMin: 0,
+        location: 'Omotesando Avenue (Jingu-bashi to Omotesando Crossing)',
+        description: 'Champagne-gold LEDs drape over 150 iconic zelkova trees stretching 1.1 km along Tokyo’s premier fashion boulevard, paired with Omotesando Hills’ atrium tree.',
+        url: 'https://www.omotesandohills.com/'
+      },
+      {
+        id: 'shinjuku-minamilumi',
+        short: 'Shinjuku Minamilumi',
+        title: 'Shinjuku Southern Terrace Winter Illumination',
+        category: 'illumination',
+        area: 'central',
+        isFree: true,
+        recurring: true,
+        days: Array.from({ length: 31 }, (_, i) => i + 1),
+        dateLabel: 'Dec 1 – Dec 31, 2026 (Nightly)',
+        time: '5:00 PM – 12:00 AM',
+        startHour: 17, startMin: 0, endHour: 24, endMin: 0,
+        location: 'Shinjuku Southern Terrace & Takashimaya Times Square',
+        description: 'Warm golden light walkways connecting Shinjuku Station South Exit to Yoyogi, featuring seasonal photo installations and late-night strolls.',
+        url: 'https://www.southernterrace.jp/'
+      },
+      {
+        id: 'marunouchi-illumination',
+        short: 'Marunouchi Gold',
+        title: 'Marunouchi Illumination (Champagne Gold Avenue)',
+        category: 'illumination',
+        area: 'beyond',
+        isFree: true,
+        recurring: true,
+        days: Array.from({ length: 31 }, (_, i) => i + 1),
+        dateLabel: 'Dec 1 – Dec 31, 2026 (Nightly)',
+        time: '4:00 PM – 11:00 PM (until 12:00 AM in late Dec)',
+        startHour: 16, startMin: 0, endHour: 23, endMin: 0,
+        location: 'Marunouchi Naka-dori (Otemachi – Tokyo Station – Yurakucho)',
+        description: '1.2 km avenue bathed in 1.2 million eco-powered champagne-gold LEDs right beside Tokyo Station, featuring winter street music and café terrace seating.',
+        url: 'https://www.marunouchi.com/'
+      },
+      {
+        id: 'roppongi-keyakizaka',
+        short: 'Keyakizaka Lights',
+        title: 'Roppongi Hills Keyakizaka Snow & Blue Illumination',
+        category: 'illumination',
+        area: 'beyond',
+        isFree: true,
+        recurring: true,
+        days: Array.from({ length: 25 }, (_, i) => i + 1),
+        dateLabel: 'Dec 1 – Dec 25, 2026 (Nightly)',
+        time: '5:00 PM – 11:00 PM',
+        startHour: 17, startMin: 0, endHour: 23, endMin: 0,
+        location: 'Roppongi Keyakizaka-dori (Minato City)',
+        description: '800,000 silver-and-blue LEDs framing the postcard view straight down the avenue toward glowing Tokyo Tower.',
+        url: 'https://www.roppongihills.com/'
+      },
+      {
+        id: 'midtown-starlight',
+        short: 'Midtown Starlight',
+        title: 'Tokyo Midtown Christmas & Starlight Garden',
+        category: 'illumination',
+        area: 'beyond',
+        isFree: true,
+        recurring: true,
+        days: Array.from({ length: 25 }, (_, i) => i + 1),
+        dateLabel: 'Dec 1 – Dec 25, 2026 (Nightly)',
+        time: '5:00 PM – 11:00 PM',
+        startHour: 17, startMin: 0, endHour: 23, endMin: 0,
+        location: 'Tokyo Midtown Garden & Grass Square (Roppongi)',
+        description: 'Choreographed light-and-bubble garden show, golden promenade trees, and the signature Galleria miniature Santa tree installation.',
+        url: 'https://www.tokyo-midtown.com/'
+      },
+      {
+        id: 'ebisu-baccarat',
+        short: 'Ebisu Chandelier',
+        title: 'Yebisu Garden Place Baccarat Eternal Lights',
+        category: 'illumination',
+        area: 'central',
+        isFree: true,
+        recurring: true,
+        days: Array.from({ length: 31 }, (_, i) => i + 1),
+        dateLabel: 'Dec 1 – Dec 31, 2026 (Nightly)',
+        time: '11:00 AM – 11:00 PM (tree lights from 4:00 PM)',
+        startHour: 16, startMin: 0, endHour: 23, endMin: 0,
+        location: 'Yebisu Garden Place Center Plaza (Shibuya)',
+        description: 'One of the world’s largest crystal Baccarat chandeliers—5m tall with 8,500+ hand-cut crystals—illuminating the European-style plaza.',
+        url: 'https://gardenplace.jp/'
+      },
+      {
+        id: 'hibiya-magic',
+        short: 'Hibiya Magic Time',
+        title: 'Hibiya Magic Time Illumination',
+        category: 'illumination',
+        area: 'beyond',
+        isFree: true,
+        recurring: true,
+        days: Array.from({ length: 31 }, (_, i) => i + 1),
+        dateLabel: 'Dec 1 – Dec 31, 2026 (Nightly)',
+        time: '4:00 PM – 11:00 PM',
+        startHour: 16, startMin: 0, endHour: 23, endMin: 0,
+        location: 'Tokyo Midtown Hibiya & Hibiya Step Square',
+        description: 'Color-shifting winter sky light displays across Hibiya Step Square and the 6th-floor Park View Garden overlooking the Imperial Palace moat.',
+        url: 'https://www.hibiya.tokyo-midtown.com/'
+      },
+      {
+        id: 'odaiba-rainbow-fireworks',
+        short: 'Odaiba Fireworks',
+        title: 'Odaiba Rainbow Fireworks (Saturday Winter Series)',
+        category: 'illumination',
+        area: 'beyond',
+        isFree: true,
+        recurring: false,
+        days: [5, 12, 19, 26],
+        dateLabel: 'Saturdays: Dec 5, 12, 19 & 26, 2026',
+        time: '7:00 PM – 7:05 PM',
+        startHour: 19, startMin: 0, endHour: 19, endMin: 15,
+        location: 'Odaiba Seaside Park (Minato City)',
+        description: 'Crisp winter firework launches over Tokyo Bay directly behind the Rainbow Bridge. Free viewing along Odaiba Marine Park boardwalk.',
+        url: 'https://www.tokyo-odaiba.net/'
+      },
+      {
+        id: 'tokyo-christmas-eve-lights',
+        short: 'Xmas Eve Lights',
+        title: 'Christmas Eve Peak Illumination Walk (Tokyo Tower & Marunouchi)',
+        category: 'illumination',
+        area: 'beyond',
+        isFree: true,
+        recurring: false,
+        days: [24],
+        dateLabel: 'Thu, Dec 24, 2026',
+        time: '5:00 PM – 12:00 AM',
+        startHour: 17, startMin: 0, endHour: 24, endMin: 0,
+        location: 'Tokyo Tower, Roppongi, Marunouchi & Shibuya',
+        description: 'Tokyo’s most festive night out—special rose-gold & red Christmas lighting on Tokyo Tower and extended evening light shows across central wards.',
+        url: 'https://www.gotokyo.org/'
+      },
+
+      // ===================== SHRINES & CULTURE =====================
+      {
+        id: 'setagaya-boroichi',
+        short: 'Setagaya Boroichi',
+        title: 'Setagaya Boroichi Historic Flea Market',
+        category: 'shrine',
+        area: 'beyond',
+        isFree: true,
+        recurring: false,
+        days: [15, 16],
+        dateLabel: 'Tue, Dec 15 – Wed, Dec 16, 2026',
+        time: '9:00 AM – 8:00 PM',
+        startHour: 9, startMin: 0, endHour: 20, endMin: 0,
+        location: 'Boroichi-dori (Setagaya Station, Setagaya City)',
+        description: '440+ year old Tokyo heritage market with 700+ stalls selling antiques, vintage kimonos, ceramics, and famous daikan-mochi rice cakes.',
+        url: 'https://www.gotokyo.org/'
+      },
+      {
+        id: 'sensoji-hagoita',
+        short: 'Hagoita-Ichi Market',
+        title: 'Senso-ji Temple Hagoita-Ichi (Battledore Market)',
+        category: 'shrine',
+        area: 'beyond',
+        isFree: true,
+        recurring: false,
+        days: [17, 18, 19],
+        dateLabel: 'Thu, Dec 17 – Sat, Dec 19, 2026',
+        time: '9:00 AM – 7:00 PM',
+        startHour: 9, startMin: 0, endHour: 19, endMin: 0,
+        location: 'Senso-ji Temple Precincts (Asakusa, Taito City)',
+        description: 'Traditional Edo-era year-end fair showcasing ornate wooden hagoita paddles crafted with kabuki portraits, lucky charms, and festive hand-clapping (tejime).',
+        url: 'https://www.senso-ji.jp/'
+      },
+      {
+        id: 'winter-solstice-yuzuyu',
+        short: 'Toji Yuzuyu Bath',
+        title: 'Winter Solstice (Toji) Yuzuyu Citrus Public Bathhouses',
+        category: 'shrine',
+        area: 'central',
+        isFree: false,
+        recurring: false,
+        days: [21],
+        dateLabel: 'Mon, Dec 21, 2026 (Winter Solstice)',
+        time: 'Opening hours vary (~3:00 PM – 11:00 PM)',
+        startHour: 15, startMin: 0, endHour: 22, endMin: 0,
+        location: 'Traditional Sento across Shibuya, Shinjuku & Taito',
+        description: 'Classic Japanese winter solstice tradition where neighborhood sento bathhouses float fragrant whole yuzu citrus in hot mineral water for good health.',
+        url: 'https://www.1010.or.jp/'
+      },
+      {
+        id: 'meiji-jingu-year-end',
+        short: 'Meiji Jingu Prep',
+        title: 'Meiji Jingu Shrine Year-End Purification & Lanterns',
+        category: 'shrine',
+        area: 'central',
+        isFree: true,
+        recurring: false,
+        days: [29, 30],
+        dateLabel: 'Tue, Dec 29 – Wed, Dec 30, 2026',
+        time: 'Daylight – Dusk',
+        startHour: 10, startMin: 0, endHour: 17, endMin: 0,
+        location: 'Meiji Jingu Shrine (Harajuku, Shibuya)',
+        description: 'Watch shrine grounds prepare massive offering boxes, new straw shimenawa ropes, and warm paper lanterns ahead of 3 million Hatsumode visitors.',
+        url: 'https://www.meijijingu.or.jp/'
+      },
+      {
+        id: 'oji-fox-parade-prep',
+        short: 'Oji Kitsune Parade',
+        title: 'Oji Kitsune-no-Gyoretsu (New Year’s Eve Fox Parade)',
+        category: 'shrine',
+        area: 'beyond',
+        isFree: true,
+        recurring: false,
+        days: [31],
+        dateLabel: 'Thu, Dec 31, 2026',
+        time: 'Late evening procession toward midnight',
+        startHour: 22, startMin: 30, endHour: 24, endMin: 0,
+        location: 'Shozoku Inari Shrine to Oji Inari Shrine (Kita City)',
+        description: 'Magical Edo-folklore night procession where hundreds of locals wear painted fox masks and kimonos carrying glowing chochin lanterns.',
+        url: 'https://kitsune.tokyo-oji.jp/'
+      },
+
+      // ===================== POP-UPS & MARKETS =====================
+      {
+        id: 'tokyo-xmas-market-gaien',
+        short: 'Tokyo Xmas Market',
+        title: 'Tokyo Christmas Market 2026 (Meiji Jingu Gaien)',
+        category: 'popup',
+        area: 'central',
+        isFree: false,
+        recurring: true,
+        days: Array.from({ length: 25 }, (_, i) => i + 1),
+        dateLabel: 'Dec 1 – Dec 25, 2026 (Daily)',
+        time: '11:00 AM – 9:30 PM',
+        startHour: 11, startMin: 0, endHour: 21, endMin: 30,
+        location: 'Meiji Jingu Gaien Soft Rubber Baseball Ground',
+        description: 'Tokyo’s flagship German-style winter market featuring the towering 14m wooden Christmas Pyramid, mulled glühwein mugs, sausages, and live carol stages.',
+        url: 'https://tokyochristmas.net/'
+      },
+      {
+        id: 'roppongi-xmas-market',
+        short: 'Roppongi Market',
+        title: 'Roppongi Hills Christmas Market (Free Entry)',
+        category: 'popup',
+        area: 'beyond',
+        isFree: true,
+        recurring: true,
+        days: Array.from({ length: 25 }, (_, i) => i + 1),
+        dateLabel: 'Dec 1 – Dec 25, 2026 (Daily)',
+        time: '11:00 AM – 9:00 PM',
+        startHour: 11, startMin: 0, endHour: 21, endMin: 0,
+        location: 'Oyane Plaza, Roppongi Hills',
+        description: 'Free-entry European market modeled after Stuttgart’s historic fair, offering handcrafted glass ornaments, warm pretzels, and seasonal hot chocolate.',
+        url: 'https://www.roppongihills.com/'
+      },
+      {
+        id: 'azabudai-hills-market',
+        short: 'Azabudai Market',
+        title: 'Azabudai Hills Christmas Market & Fir Tree Plaza',
+        category: 'popup',
+        area: 'beyond',
+        isFree: true,
+        recurring: true,
+        days: Array.from({ length: 25 }, (_, i) => i + 1),
+        dateLabel: 'Dec 1 – Dec 25, 2026 (Daily)',
+        time: '11:00 AM – 9:00 PM',
+        startHour: 11, startMin: 0, endHour: 21, endMin: 0,
+        location: 'Azabudai Hills Central Green (Minato City)',
+        description: 'Chic modern architectural plaza hosting artisan holiday food booths, a glowing 12m champagne-gold fir tree, and Japanese design gift stalls.',
+        url: 'https://www.azabudai-hills.com/'
+      },
+      {
+        id: 'shibuya-parco-popup',
+        short: 'Shibuya PARCO Pop-Up',
+        title: 'Shibuya PARCO Winter Anime & Art Capsule Pop-Ups',
+        category: 'popup',
+        area: 'central',
+        isFree: true,
+        recurring: true,
+        days: Array.from({ length: 30 }, (_, i) => i + 1),
+        dateLabel: 'Dec 1 – Dec 30, 2026 (Daily)',
+        time: '11:00 AM – 9:00 PM',
+        startHour: 11, startMin: 0, endHour: 21, endMin: 0,
+        location: 'Shibuya PARCO (Udagawacho, Shibuya)',
+        description: 'Free-entry rotating limited-edition anime, indie illustrator, and Nintendo/Pokémon holiday capsule pop-ups across the 4th–6th floors.',
+        url: 'https://shibuya.parco.jp/'
+      },
+      {
+        id: 'harajuku-winter-popup',
+        short: 'Harajuku Pop-Up',
+        title: 'Harajuku Tokyu Plaza & Harakado Winter Pop-Up Fair',
+        category: 'popup',
+        area: 'central',
+        isFree: true,
+        recurring: false,
+        days: [12, 13, 19, 20],
+        dateLabel: 'Weekends: Dec 12–13 & Dec 19–20, 2026',
+        time: '11:00 AM – 8:00 PM',
+        startHour: 11, startMin: 0, endHour: 20, endMin: 0,
+        location: 'Harakado Rooftop Terrace (Jingumae Crossing)',
+        description: 'Weekend rooftop pop-up craft market with matcha treats, indie zines, and free skyline photo overlooks of Omotesando’s golden illuminations.',
+        url: 'https://harakado.tokyu-plaza.com/'
+      },
+      {
+        id: 'comiket-winter',
+        short: 'Winter Comiket 109',
+        title: 'Comic Market 109 (Comiket) — Winter 2026',
+        category: 'popup',
+        area: 'beyond',
+        isFree: false,
+        recurring: false,
+        days: [29, 30, 31],
+        dateLabel: 'Tue, Dec 29 – Thu, Dec 31, 2026',
+        time: '10:30 AM – 4:00 PM',
+        startHour: 10, startMin: 30, endHour: 16, endMin: 0,
+        location: 'Tokyo Big Sight (Ariake, Koto City)',
+        description: 'The world’s largest self-published manga, indie game, corporate anime booth, and cosplay convention drawing hundreds of thousands of creators and fans.',
+        url: 'https://www.comiket.co.jp/'
+      },
+      {
+        id: 'ameyoko-year-end',
+        short: 'Ameyoko Year-End',
+        title: 'Ameyoko Street Year-End Seafood & New Year Rush',
+        category: 'popup',
+        area: 'beyond',
+        isFree: true,
+        recurring: false,
+        days: [27, 28, 29, 30, 31],
+        dateLabel: 'Dec 27 – Dec 31, 2026',
+        time: '9:00 AM – 7:00 PM (busiest Dec 30–31)',
+        startHour: 9, startMin: 0, endHour: 19, endMin: 0,
+        location: 'Ameyoko Shopping Street (Ueno – Okachimachi)',
+        description: 'Electric year-end open-air market where vendors shout discounts on crab, maguro, kamaboko, and osechi delicacies ahead of New Year’s Day.',
+        url: 'https://www.ameyoko.net/'
+      },
+
+      // ===================== CONCERTS & LIVE MUSIC =====================
+      {
+        id: 'suntory-daiku',
+        short: 'Suntory Hall Daiku',
+        title: 'Beethoven’s Symphony No. 9 (“Daiku” Year-End Concert)',
+        category: 'concert',
+        area: 'beyond',
+        isFree: false,
+        recurring: false,
+        days: [22, 23, 27, 28],
+        dateLabel: 'Select Dates: Dec 22, 23, 27 & 28, 2026',
+        time: '7:00 PM (Dec 27 matinee 2:00 PM)',
+        startHour: 19, startMin: 0, endHour: 21, endMin: 15,
+        location: 'Suntory Hall (Akasaka, Minato City)',
+        description: 'Japan’s beloved December orchestral tradition—massive choirs and symphonies performing Beethoven’s Ninth (“Ode to Joy”) inside Tokyo’s finest concert hall.',
+        url: 'https://www.suntory.com/culture-sports/suntoryhall/'
+      },
+      {
+        id: 'blue-note-xmas',
+        short: 'Blue Note Jazz',
+        title: 'Blue Note Tokyo Holiday Jazz Sessions',
+        category: 'concert',
+        area: 'central',
+        isFree: false,
+        recurring: false,
+        days: [18, 19, 24, 25],
+        dateLabel: 'Dec 18, 19, 24 & 25, 2026',
+        time: '6:00 PM & 8:45 PM sets',
+        startHour: 18, startMin: 0, endHour: 22, endMin: 30,
+        location: 'Blue Note Tokyo (Minami-Aoyama, Shibuya/Minato)',
+        description: 'Intimate world-class jazz club nights featuring special winter quartets and festive holiday dining menus.',
+        url: 'https://www.bluenote.co.jp/'
+      },
+      {
+        id: 'shibuya-free-street-jazz',
+        short: 'Marunouchi Live',
+        title: 'Marunouchi Winter Acoustic & Choral Showcase',
+        category: 'concert',
+        area: 'beyond',
+        isFree: true,
+        recurring: false,
+        days: [12, 19, 24],
+        dateLabel: 'Dec 12, 19 & 24, 2026',
+        time: '5:30 PM – 7:00 PM',
+        startHour: 17, startMin: 30, endHour: 19, endMin: 0,
+        location: 'Marunouchi Bldg. Marucube Atrium (Tokyo Station)',
+        description: 'Free indoor live acoustic jazz, strings, and seasonal choir sets underneath the glowing Marunouchi winter tree.',
+        url: 'https://www.marunouchi.com/'
+      },
+      {
+        id: 'budokan-year-end',
+        short: 'Budokan Live',
+        title: 'Nippon Budokan Year-End Special Live Series',
+        category: 'concert',
+        area: 'beyond',
+        isFree: false,
+        recurring: false,
+        days: [26, 27, 29],
+        dateLabel: 'Dec 26, 27 & 29, 2026',
+        time: 'Doors 5:00 PM / Show 6:00 PM',
+        startHour: 18, startMin: 0, endHour: 21, endMin: 0,
+        location: 'Nippon Budokan (Kitanomaru Park, Chiyoda)',
+        description: 'Iconic octagonal arena hosting marquee year-end J-Rock and pop farewell concerts closing out 2026.',
+        url: 'https://www.nipponbudokan.or.jp/'
+      },
+      {
+        id: 'shinjuku-pit-inn',
+        short: 'Pit Inn Jazz Night',
+        title: 'Shinjuku Pit Inn Late-Year Jazz Jam',
+        category: 'concert',
+        area: 'central',
+        isFree: false,
+        recurring: false,
+        days: [11, 20, 30],
+        dateLabel: 'Dec 11, 20 & 30, 2026',
+        time: '7:30 PM – 10:30 PM',
+        startHour: 19, startMin: 30, endHour: 22, endMin: 30,
+        location: 'Shinjuku Pit Inn (Shinjuku 2-chome)',
+        description: 'Legendary underground Tokyo jazz room presenting tight modern trio and horn sets right near Shinjuku Gyoen.',
+        url: 'https://pit-inn.com/'
+      },
+
+      // ===================== STAGE & KABUKI =====================
+      {
+        id: 'kabukiza-dec',
+        short: 'Kabuki-za Show',
+        title: 'Kabuki-za December Grand Performance (Shimai & Classics)',
+        category: 'stage',
+        area: 'beyond',
+        isFree: false,
+        recurring: true,
+        days: Array.from({ length: 26 }, (_, i) => i + 1).filter(d => d !== 1),
+        dateLabel: 'Dec 2 – Dec 26, 2026 (Matinee & Evening)',
+        time: '11:00 AM / 4:30 PM (Single-Act tickets available)',
+        startHour: 16, startMin: 30, endHour: 20, endMin: 30,
+        location: 'Kabuki-za Theatre (Ginza, Chuo City)',
+        description: 'Traditional Japanese kabuki theater in Ginza featuring seasonal winter dramas and accessible one-act (hitomaku-mi) balcony seats.',
+        url: 'https://www.kabukiweb.net/'
+      },
+      {
+        id: 'teamlab-borderless',
+        short: 'teamLab Borderless',
+        title: 'teamLab Borderless: MORI Building Digital Art Museum',
+        category: 'stage',
+        area: 'beyond',
+        isFree: false,
+        recurring: true,
+        days: Array.from({ length: 31 }, (_, i) => i + 1),
+        dateLabel: 'Dec 1 – Dec 31, 2026 (Daily)',
+        time: '9:00 AM – 9:00 PM',
+        startHour: 18, startMin: 0, endHour: 21, endMin: 0,
+        location: 'Azabudai Hills Garden Plaza B (Minato City)',
+        description: 'Boundary-less projected digital artworks flowing across mirrored rooms, featuring seasonal winter floral blooms and Bubble Universe.',
+        url: 'https://www.teamlab.art/e/tokyo/'
+      },
+      {
+        id: 'nnt-nutcracker',
+        short: 'Tokyo Nutcracker',
+        title: 'New National Theatre Tokyo — “The Nutcracker” Ballet',
+        category: 'stage',
+        area: 'central',
+        isFree: false,
+        recurring: false,
+        days: [18, 19, 20, 23, 24, 25],
+        dateLabel: 'Dec 18–20 & Dec 23–25, 2026',
+        time: '2:00 PM & 6:30 PM performances',
+        startHour: 18, startMin: 30, endHour: 20, endMin: 45,
+        location: 'New National Theatre Tokyo (Shinjuku / Hatsudai)',
+        description: 'Holiday favorite performed by the National Ballet of Japan with full live orchestra just one stop from Shinjuku.',
+        url: 'https://www.nntt.jac.go.jp/english/'
+      },
+      {
+        id: 'shibuya-free-projection',
+        short: 'Tokyo Tochō Lights',
+        title: 'TOKYO Night & Light (Gov’t Bldg. Projection Mapping)',
+        category: 'stage',
+        area: 'central',
+        isFree: true,
+        recurring: true,
+        days: Array.from({ length: 31 }, (_, i) => i + 1),
+        dateLabel: 'Dec 1 – Dec 31, 2026 (Nightly)',
+        time: '5:30 PM – 9:30 PM (every 30 mins)',
+        startHour: 17, startMin: 30, endHour: 21, endMin: 30,
+        location: 'Tokyo Metropolitan Gov’t Bldg. (Nishi-Shinjuku)',
+        description: 'Guinness World Record largest permanent architectural projection mapping show—free nightly visual art across the towering twin skyscrapers.',
+        url: 'https://tokyoprojectionmappingproject.jp/en/'
+      },
+
+      // ===================== NYE & HATSUMODE =====================
+      {
+        id: 'tokyo-tower-nye',
+        short: 'Tokyo Tower NYE',
+        title: 'Tokyo Tower & Skytree Special Year-End Illumination',
+        category: 'nye',
+        area: 'beyond',
+        isFree: true,
+        recurring: false,
+        days: [30, 31],
+        dateLabel: 'Wed, Dec 30 – Thu, Dec 31, 2026',
+        time: 'Sunset – Late Night (incl. midnight switchover)',
+        startHour: 17, startMin: 0, endHour: 24, endMin: 0,
+        location: 'Tokyo Tower (Minato) & Tokyo Skytree (Sumida)',
+        description: 'Both Tokyo landmarks shine with special white-and-gold year-end light displays celebrating the transition from 2026 to 2027.',
+        url: 'https://www.tokyotower.co.jp/en/'
+      },
+      {
+        id: 'shibuya-nye-advisory',
+        short: 'Shibuya NYE Notice',
+        title: 'Shibuya Scramble Year-End Crowd & Countdown Notice',
+        category: 'nye',
+        area: 'central',
+        isFree: true,
+        recurring: false,
+        days: [31],
+        dateLabel: 'Thu, Dec 31, 2026',
+        time: '6:00 PM – 1:00 AM (No official street countdown)',
+        startHour: 18, startMin: 0, endHour: 24, endMin: 0,
+        location: 'Shibuya Scramble Crossing',
+        description: 'Note: Shibuya Ward traditionally cancels the street countdown and restricts outdoor drinking on NYE—enjoy nearby shrines, rooftops, or Shinjuku projection mapping instead.',
+        url: 'https://www.city.shibuya.tokyo.jp/'
+      },
+      {
+        id: 'zojoji-joya-no-kane',
+        short: 'Zojo-ji Bells',
+        title: 'Zojo-ji Temple Joya no Kane (108 New Year’s Bells)',
+        category: 'nye',
+        area: 'beyond',
+        isFree: true,
+        recurring: false,
+        days: [31],
+        dateLabel: 'Thu, Dec 31, 2026',
+        time: '11:00 PM – 12:30 AM (ringing begins near midnight)',
+        startHour: 23, startMin: 0, endHour: 24, endMin: 0,
+        location: 'Zojo-ji Temple (beside Tokyo Tower, Minato City)',
+        description: 'Ring in 2027 beneath the glowing silhouette of Tokyo Tower as monks strike the historic bronze bell 108 times to purify worldly desires.',
+        url: 'https://www.zojoji.or.jp/en/'
+      },
+      {
+        id: 'sensoji-hatsumode-midnight',
+        short: 'Senso-ji Hatsumode',
+        title: 'Senso-ji Temple Midnight Joya no Kane & Hatsumode',
+        category: 'nye',
+        area: 'beyond',
+        isFree: true,
+        recurring: false,
+        days: [31],
+        dateLabel: 'Thu, Dec 31, 2026 – Fri, Jan 1, 2027',
+        time: '11:30 PM – Late Night',
+        startHour: 23, startMin: 30, endHour: 24, endMin: 0,
+        location: 'Senso-ji Temple (Asakusa, Taito City)',
+        description: 'Atmospheric lantern-lit temple gathering with warm amazake stalls along Nakamise-dori as crowds welcome the first prayer of the new year.',
+        url: 'https://www.senso-ji.jp/'
+      },
+
+      // ===================== RED BULL GAMING SPHERE TOKYO =====================
+      {
+        id: 'rb-tatakai-tuesday',
+        short: 'Tatakai Tuesday',
+        title: 'Tatakai Tuesday — Weekly Tokyo FGC Night (Red Bull Gaming Sphere)',
+        category: 'gaming',
+        area: 'beyond',
+        isFree: true,
+        recurring: true,
+        days: [1, 8, 15, 22, 29],
+        dateLabel: 'Every Tuesday (Dec 1, 8, 15, 22 & 29, 2026)',
+        time: 'Doors 6:00 PM / Brackets 8:00 PM (JST)',
+        startHour: 18, startMin: 0, endHour: 22, endMin: 0,
+        location: 'Red Bull Gaming Sphere Tokyo (Ferte Nakano B1F, Nakano-ku)',
+        description: 'Tokyo’s premier weekly grassroots fighting game community gathering featuring casual setups and offline brackets for Tekken 8, Guilty Gear Strive, and Granblue Fantasy Versus: Rising. Check @TatakaiTuesday on X / start.gg for weekly lineup & holiday notes.',
+        url: 'https://www.start.gg/'
+      },
+      {
+        id: 'rb-paradise-cup',
+        short: 'Paradise Cup SF6',
+        title: 'Paradise Cup — Street Fighter 6 Community Bracket (Red Bull Sphere)',
+        category: 'gaming',
+        area: 'beyond',
+        isFree: true,
+        recurring: false,
+        days: [4, 11, 18],
+        dateLabel: 'Select Fridays: Dec 4, 11 & 18, 2026',
+        time: 'Check-in 6:00 PM / Bracket 8:00 PM – 10:00 PM',
+        startHour: 18, startMin: 0, endHour: 22, endMin: 0,
+        location: 'Red Bull Gaming Sphere Tokyo (Ferte Nakano B1F, Nakano-ku)',
+        description: 'Regular community-run offline Street Fighter 6 tournament and open sparring session hosted inside Red Bull’s Nakano esports studio. Confirm entry slots on start.gg.',
+        url: 'https://www.start.gg/'
+      },
+      {
+        id: 'rb-zeta-fight-arena',
+        short: 'ZETA Fight Arena',
+        title: 'ZETA FIGHT ARENA Set 19 Supported by Riot Games',
+        category: 'gaming',
+        area: 'beyond',
+        isFree: true,
+        recurring: false,
+        days: [26],
+        dateLabel: 'Sat, Dec 26, 2026',
+        time: 'Check venue / start.gg for exact session hours',
+        startHour: 13, startMin: 0, endHour: 19, endMin: 0,
+        location: 'Red Bull Gaming Sphere Tokyo (Ferte Nakano B1F, Nakano-ku)',
+        description: 'Year-end offline fighting game showcase and arena event hosted by ZETA DIVISION and supported by Riot Games at Red Bull Gaming Sphere Tokyo.',
+        url: 'https://www.start.gg/'
+      },
+
+      // ===================== ANIME POP-UPS & EXHIBITIONS =====================
+      {
+        id: 'anime-girls-band-cry',
+        short: 'GIRLS BAND CRY',
+        title: 'GIRLS BAND CRY Special Exhibition (Free Entry)',
+        category: 'anime',
+        area: 'beyond',
+        isFree: true,
+        recurring: true,
+        days: Array.from({ length: 31 }, (_, i) => i + 1),
+        dateLabel: 'Dec 1 – Dec 31, 2026 (Through Jan 31, 2027)',
+        time: '11:00 AM – 7:00 PM (closed Mondays if applicable)',
+        startHour: 11, startMin: 0, endHour: 19, endMin: 0,
+        location: 'Anime Tokyo Station (Ikebukuro, Toshima City)',
+        description: 'Free archival showcase celebrating Toei Animation’s hit rock band anime, featuring production art, character sheets, and photo spots.',
+        url: 'https://animetokyo.jp/'
+      },
+      {
+        id: 'anime-jojo-parco',
+        short: 'JoJo × PARCO',
+        title: 'JoJo’s Bizarre Adventure × PARCO Winter Grand Bazar Pop-Up',
+        category: 'anime',
+        area: 'central',
+        isFree: true,
+        recurring: false,
+        days: Array.from({ length: 13 }, (_, i) => i + 19),
+        dateLabel: 'Sat, Dec 19 – Thu, Dec 31, 2026 (Through early 2027)',
+        time: '11:00 AM – 9:00 PM',
+        startHour: 11, startMin: 0, endHour: 21, endMin: 0,
+        location: 'Shibuya PARCO (Udagawacho, Shibuya)',
+        description: 'Major winter collaboration pop-up featuring exclusive JoJo key visuals, limited-run apparel, and themed café menu items.',
+        url: 'https://shibuya.parco.jp/'
+      },
+      {
+        id: 'anime-tsukiuta-popup',
+        short: 'Tsukiuta. Pop-Up',
+        title: 'Tsukiuta. “White Christmas” Pop-Up Shop',
+        category: 'anime',
+        area: 'central',
+        isFree: true,
+        recurring: false,
+        days: Array.from({ length: 9 }, (_, i) => i + 23),
+        dateLabel: 'Wed, Dec 23 – Thu, Dec 31, 2026 (Through Jan 6, 2027)',
+        time: '10:00 AM – 9:00 PM',
+        startHour: 10, startMin: 0, endHour: 21, endMin: 0,
+        location: 'MEDICOS SHOP Shibuya (MAGNET by SHIBUYA109, 5F)',
+        description: 'Holiday-themed pop-up store debuting original “White Christmas” illustrations, acrylic stands, and bonus giveaway postcards.',
+        url: 'https://www.medicos-e.net/'
+      },
+      {
+        id: 'anime-jujutsu-kaisen-conclusion',
+        short: 'Jujutsu Kaisen展',
+        title: 'Gege Akutami “Jujutsu Kaisen” Conclusion Exhibition (Kanketsu-ten)',
+        category: 'anime',
+        area: 'central',
+        isFree: false,
+        recurring: false,
+        days: Array.from({ length: 7 }, (_, i) => i + 25),
+        dateLabel: 'Fri, Dec 25 – Thu, Dec 31, 2026 (Through Jan 25, 2027 · Closed Jan 1)',
+        time: 'Timed-entry reservation required (check official site)',
+        startHour: 10, startMin: 0, endHour: 20, endMin: 0,
+        location: 'Shinjuku Sumitomo Building Sankaku Hiroba (Triangle Plaza, Shinjuku)',
+        description: 'Grand finale stop returning to Shinjuku—the setting of the Shinjuku Showdown arc. Features never-before-seen storyboards, drafts from Vols. 28–30, author commentary, a new Yuta & Rika visual, and exclusive merch.',
+        url: 'https://jujutsukaisen-ten.com/'
+      },
+      {
+        id: 'anime-mappa-expo-15th',
+        short: 'MAPPA EXPO 15th',
+        title: 'MAPPA EXPO 15th Anniversary Exhibition',
+        category: 'anime',
+        area: 'beyond',
+        isFree: false,
+        recurring: false,
+        days: Array.from({ length: 7 }, (_, i) => i + 1),
+        dateLabel: 'Dec 1 – Mon, Dec 7, 2026',
+        time: '11:00 AM – 8:00 PM',
+        startHour: 11, startMin: 0, endHour: 20, endMin: 0,
+        location: 'Yurakucho Museum (Yurakucho / Ginza border)',
+        description: '15th-anniversary studio retrospective showcasing original keyframes, storyboards, and displays from MAPPA’s landmark anime catalog (ended Dec 7).',
+        url: 'https://www.mappa.co.jp/'
+      },
+      {
+        id: 'anime-uoto-10th',
+        short: 'Uoto 10th (UO10)',
+        title: 'Uoto 10th Anniversary Exhibition “UO10”',
+        category: 'anime',
+        area: 'beyond',
+        isFree: false,
+        recurring: false,
+        days: Array.from({ length: 13 }, (_, i) => i + 19),
+        dateLabel: 'Sat, Dec 19 – Thu, Dec 31, 2026 (Through Feb 23, 2027)',
+        time: '11:00 AM – 8:00 PM',
+        startHour: 11, startMin: 0, endHour: 20, endMin: 0,
+        location: 'Yurakucho Museum (Chiyoda / Ginza border)',
+        description: 'Celebrates 10 years of acclaimed manga creator Uoto (Orb: On the Movements of the Earth, Hyakuemu) with original manuscript art and retrospectives.',
+        url: 'https://www.tokyoartbeat.com/'
+      },
+      {
+        id: 'anime-yamato-records',
+        short: 'Space Battleship Yamato',
+        title: 'Space Battleship Yamato Complete Records Exhibition',
+        category: 'anime',
+        area: 'beyond',
+        isFree: false,
+        recurring: false,
+        days: Array.from({ length: 17 }, (_, i) => i + 11),
+        dateLabel: 'Fri, Dec 11 – Sun, Dec 27, 2026',
+        time: '10:00 AM – 8:00 PM',
+        startHour: 10, startMin: 0, endHour: 20, endMin: 0,
+        location: 'Kita-Senju Marui 7F (Adachi City)',
+        description: 'Comprehensive archival exhibition spanning classic Space Battleship Yamato blueprints, production cels, mechanical designs, and series history.',
+        url: 'https://www.0101.co.jp/084/'
+      },
+      {
+        id: 'anime-biohazard-30th',
+        short: 'BIOHAZARD 30th',
+        title: 'THE WORLD OF BIOHAZARD 30th Anniversary Exhibition',
+        category: 'anime',
+        area: 'beyond',
+        isFree: false,
+        recurring: false,
+        days: Array.from({ length: 24 }, (_, i) => i + 1),
+        dateLabel: 'Dec 1 – Thu, Dec 24, 2026 (Final Day Today!)',
+        time: '10:00 AM – 8:00 PM',
+        startHour: 10, startMin: 0, endHour: 20, endMin: 0,
+        location: 'Tokyo (Special Exhibition Venue)',
+        description: '30th-anniversary celebration of Capcom’s Resident Evil (Biohazard) franchise featuring concept art, life-size props, and survival-horror archives.',
+        url: 'https://www.capcom-games.com/'
+      },
+      {
+        id: 'anime-captain-tsubasa',
+        short: 'Captain Tsubasa Art',
+        title: 'Captain Tsubasa: One World One Team Art Exhibition 2026',
+        category: 'anime',
+        area: 'central',
+        isFree: true,
+        recurring: false,
+        days: Array.from({ length: 17 }, (_, i) => i + 11),
+        dateLabel: 'Fri, Dec 11 – Sun, Dec 27, 2026',
+        time: '11:00 AM – 7:00 PM',
+        startHour: 11, startMin: 0, endHour: 19, endMin: 0,
+        location: 'GAAAT Gallery Tokyo (Shibuya)',
+        description: 'World-touring exhibition presenting iconic Captain Tsubasa manga and anime artwork printed on signature Metal Canvas Art.',
+        url: 'https://gallery.gaaat.com/'
+      },
+      {
+        id: 'anime-yugioh-art-works',
+        short: 'Yu-Gi-Oh! Art Works',
+        title: 'Kazuki Takahashi Original Art Exhibition: YU-GI-OH! ART WORKS (30th Anniversary)',
+        category: 'anime',
+        area: 'beyond',
+        isFree: false,
+        recurring: false,
+        days: Array.from({ length: 20 }, (_, i) => i + 12),
+        dateLabel: 'Sat, Dec 12 – Thu, Dec 31, 2026 (Through Feb 21, 2027 · Tokyo Only)',
+        time: '10:00 AM – 8:00 PM (last entry 7:30 PM; timed-entry via e+)',
+        startHour: 10, startMin: 0, endHour: 20, endMin: 0,
+        location: 'CREATIVE MUSEUM TOKYO (TODA BUILDING 6F, 1-7-1 Kyobashi, Chuo-ku)',
+        description: 'First large-scale original art exhibition celebrating Yu-Gi-Oh!’s 30th anniversary: 370+ manuscripts, color artwork, rough sketches, themed café, and a random “My Turn!!” double-layer sticker bonus (7 min walk from Tokyo Station Yaesu Exit). General ¥2,200.',
+        url: 'https://t-kazuki-ten.com/'
+      },
+      {
+        id: 'anime-shugo-chara',
+        short: 'Shugo Chara! 20th',
+        title: 'Shugo Chara! 20th Anniversary Original Art Exhibition',
+        category: 'anime',
+        area: 'beyond',
+        isFree: false,
+        recurring: false,
+        days: Array.from({ length: 16 }, (_, i) => i + 12),
+        dateLabel: 'Sat, Dec 12 – Sun, Dec 27, 2026',
+        time: '10:00 AM – 8:00 PM',
+        startHour: 10, startMin: 0, endHour: 20, endMin: 0,
+        location: 'Tokyo Solamachi 5F Space 634 (Tokyo Skytree)',
+        description: 'First major original art exhibition celebrating 20 years of PEACH-PIT’s beloved series, with raw manuscripts and recreated iconic scenes.',
+        url: 'https://www.tokyo-solamachi.jp/'
+      },
+      {
+        id: 'anime-haikyu-roppongi',
+        short: 'Haikyu!! Exhibit',
+        title: 'Haruichi Furudate Haikyu!! Exhibition: The Challengers',
+        category: 'anime',
+        area: 'beyond',
+        isFree: false,
+        recurring: true,
+        days: Array.from({ length: 31 }, (_, i) => i + 1),
+        dateLabel: 'Dec 1 – Dec 31, 2026 (Through Jan 11, 2027)',
+        time: '10:00 AM – 8:00 PM (timed entry tickets recommended)',
+        startHour: 10, startMin: 0, endHour: 20, endMin: 0,
+        location: 'Mori Arts Center Gallery (Roppongi Hills 52F)',
+        description: 'Sky-high major manga & anime exhibition celebrating Haikyu!! with dramatic wall-scale panels, original ink art, and exclusive goods.',
+        url: 'https://macg.roppongihills.com/'
+      },
+      {
+        id: 'anime-evangelion-30th',
+        short: 'ALL OF EVANGELION',
+        title: '30th Anniversary Exhibition “ALL OF EVANGELION”',
+        category: 'anime',
+        area: 'beyond',
+        isFree: false,
+        recurring: true,
+        days: Array.from({ length: 31 }, (_, i) => i + 1),
+        dateLabel: 'Dec 1 – Dec 31, 2026 (Through Jan 11, 2027)',
+        time: '10:00 AM – 8:00 PM (check official timed-entry slots)',
+        startHour: 10, startMin: 0, endHour: 20, endMin: 0,
+        location: 'Tokyo (Special Exhibition Venue)',
+        description: 'Landmark 30th-anniversary retrospective spanning Evangelion’s TV series through the Rebuild films with rare cels, layouts, and studio archives.',
+        url: 'https://www.evangelion.co.jp/'
+      },
+      {
+        id: 'anime-shojo-manga-nact',
+        short: 'Shojo Manga Infinity',
+        title: 'Shojo Manga Infinity (2nd Term — Moto Hagio, Ryoko Yamagishi & Waki Yamato)',
+        category: 'anime',
+        area: 'beyond',
+        isFree: false,
+        recurring: false,
+        days: Array.from({ length: 16 }, (_, i) => i + 16),
+        dateLabel: 'Wed, Dec 16 – Thu, Dec 31, 2026 (2nd Term)',
+        time: '10:00 AM – 6:00 PM (Fri/Sat until 8:00 PM; closed Tue)',
+        startHour: 10, startMin: 0, endHour: 18, endMin: 0,
+        location: 'The National Art Center, Tokyo (Roppongi)',
+        description: 'Massive museum exhibition honoring three legendary pioneers of shojo manga with refreshed second-term original artwork.',
+        url: 'https://www.nact.jp/english/'
+      },
+      {
+        id: 'anime-blue-archive-aquarium',
+        short: 'Blue Archive × Aquarium',
+        title: 'Sunshine Aquarium × Blue Archive (“Abydos Aquarium”)',
+        category: 'anime',
+        area: 'beyond',
+        isFree: false,
+        recurring: true,
+        days: Array.from({ length: 31 }, (_, i) => i + 1),
+        dateLabel: 'Dec 1 – Dec 31, 2026 (Through Jan 17, 2027)',
+        time: '10:00 AM – 6:00 PM',
+        startHour: 10, startMin: 0, endHour: 18, endMin: 0,
+        location: 'Sunshine Aquarium (Ikebukuro, Toshima City)',
+        description: 'Special aquarium takeover featuring Blue Archive character displays, observation story records, and limited collab merchandise.',
+        url: 'https://sunshinecity.jp/en/aquarium/'
+      },
+      {
+        id: 'anime-apothecary-tenbo',
+        short: 'Apothecary Diaries',
+        title: 'Sunshine 60 Observatory × The Apothecary Diaries',
+        category: 'anime',
+        area: 'beyond',
+        isFree: false,
+        recurring: true,
+        days: Array.from({ length: 31 }, (_, i) => i + 1),
+        dateLabel: 'Dec 1 – Dec 31, 2026 (Through Jan 31, 2027)',
+        time: '11:00 AM – 9:00 PM',
+        startHour: 11, startMin: 0, endHour: 21, endMin: 0,
+        location: 'Tenbo Park, Sunshine 60 60F (Ikebukuro)',
+        description: 'High-altitude “The Late Consort’s Treasure” concept exhibition pairing panoramic Tokyo skyline views with themed décor and drinks.',
+        url: 'https://sunshinecity.jp/en/observatory/'
+      },
+      {
+        id: 'anime-sasaki-miyano-cafe',
+        short: 'Sasaki & Miyano Café',
+        title: 'Sasaki and Miyano 10th Anniversary Collaboration Café',
+        category: 'anime',
+        area: 'beyond',
+        isFree: false,
+        recurring: false,
+        days: Array.from({ length: 8 }, (_, i) => i + 24),
+        dateLabel: 'Thu, Dec 24 – Thu, Dec 31, 2026',
+        time: '11:00 AM – 8:30 PM (advance reservation recommended)',
+        startHour: 11, startMin: 0, endHour: 20, endMin: 30,
+        location: 'Akihabara Collaboration Café (Chiyoda City)',
+        description: 'Anniversary themed café celebrating 10 years of Sasaki and Miyano with character-inspired desserts, drinks, and exclusive souvenir coasters.',
+        url: 'https://collabo-cafe.com/'
+      },
+
+      // ===================== TOKYO DISNEYLAND & DISNEYSEA =====================
+      {
+        id: 'tdl-toys-wondrous-christmas',
+        short: 'TDL Xmas Parade',
+        title: 'Tokyo Disneyland “Toys Wondrous Christmas!” & Dreamlights (Holiday Ver.)',
+        category: 'disney',
+        area: 'beyond',
+        isFree: false,
+        recurring: true,
+        days: Array.from({ length: 25 }, (_, i) => i + 1),
+        dateLabel: 'Dec 1 – Fri, Dec 25, 2026 (Daily · Included w/ Park Ticket)',
+        time: 'Daytime parade (~45 min) + evening Electrical Parade Dreamlights',
+        startHour: 15, startMin: 25, endHour: 20, endMin: 30,
+        location: 'Tokyo Disneyland (Maihama, Urayasu)',
+        description: 'Santa Claus, Mickey & friends, and toys from Santa’s workshop headline the daytime parade, followed by the Christmas-remixed Electrical Parade Dreamlights and World Bazaar’s grand tree.',
+        url: 'https://www.tokyodisneyresort.jp/en/tdl/'
+      },
+      {
+        id: 'tds-christmas-greeting',
+        short: 'DisneySea Xmas Show',
+        title: 'Tokyo DisneySea “Disney Christmas Greeting” (25th Anniversary Edition)',
+        category: 'disney',
+        area: 'beyond',
+        isFree: false,
+        recurring: true,
+        days: Array.from({ length: 25 }, (_, i) => i + 1),
+        dateLabel: 'Dec 1 – Fri, Dec 25, 2026 (Twice Daily · Included w/ Park Ticket)',
+        time: 'Mediterranean Harbor barge show (~15 min, twice daily)',
+        startHour: 11, startMin: 45, endHour: 15, endMin: 0,
+        location: 'Tokyo DisneySea — Mediterranean Harbor (Maihama, Urayasu)',
+        description: 'Mickey, Duffy & friends sail with Santa aboard a festive barge alongside DisneySea’s special 25th Anniversary “Jubilee Blue” centerpiece Christmas tree.',
+        url: 'https://www.tokyodisneyresort.jp/en/tds/'
+      },
+      {
+        id: 'tdr-starbright-christmas',
+        short: 'Starbright Fireworks',
+        title: 'Starbright Christmas Fireworks (Disneyland & DisneySea)',
+        category: 'disney',
+        area: 'beyond',
+        isFree: false,
+        recurring: true,
+        days: Array.from({ length: 25 }, (_, i) => i + 1),
+        dateLabel: 'Dec 1 – Fri, Dec 25, 2026 (Nightly · Weather Permitting)',
+        time: '~8:30 PM (check Tokyo Disney Resort app daily)',
+        startHour: 20, startMin: 30, endHour: 20, endMin: 45,
+        location: 'Tokyo Disneyland & Tokyo DisneySea',
+        description: 'Evening holiday fireworks synchronized to festive Disney Christmas music visible across both parks.',
+        url: 'https://www.tokyodisneyresort.jp/en/'
+      },
+      {
+        id: 'tdl-holiday-overlays',
+        short: 'Holiday Nightmare',
+        title: 'Haunted Mansion “Holiday Nightmare” & Country Bear “Jingle Bell Jamboree”',
+        category: 'disney',
+        area: 'beyond',
+        isFree: false,
+        recurring: true,
+        days: Array.from({ length: 31 }, (_, i) => i + 1),
+        dateLabel: 'Dec 1 – Dec 31, 2026 (Continues past Dec 25!)',
+        time: 'All day during park hours (included w/ park ticket)',
+        startHour: 9, startMin: 0, endHour: 21, endMin: 0,
+        location: 'Tokyo Disneyland — Fantasyland & Westernland',
+        description: 'Fan-favorite seasonal overlays remain open after Christmas: The Nightmare Before Christmas makeover at Haunted Mansion and Country Bear Theater’s winter holiday show (through Jan 16, 2027).',
+        url: 'https://www.tokyodisneyresort.jp/en/tdl/'
+      },
+      {
+        id: 'tds-sparkling-jubilee',
+        short: 'DisneySea 25th',
+        title: 'Tokyo DisneySea 25th “Sparkling Jubilee” & Duffy Winter Program',
+        category: 'disney',
+        area: 'beyond',
+        isFree: false,
+        recurring: true,
+        days: Array.from({ length: 31 }, (_, i) => i + 1),
+        dateLabel: 'Dec 1 – Dec 31, 2026 (Ongoing Anniversary)',
+        time: 'All day during park hours (regular admission)',
+        startHour: 9, startMin: 0, endHour: 21, endMin: 0,
+        location: 'Tokyo DisneySea (Maihama, Urayasu)',
+        description: 'Celebrate DisneySea’s 25th anniversary with “Jubilee Blue” decorations, exclusive winter Duffy & Friends décor/merchandise, and seasonal dining across Mediterranean Harbor and American Waterfront.',
+        url: 'https://www.tokyodisneyresort.jp/en/tds/'
+      },
+      {
+        id: 'tdr-nye-notice',
+        short: 'Disney NYE Hours',
+        title: 'Tokyo Disney Resort New Year’s Eve Notice (Standard Hours Only)',
+        category: 'disney',
+        area: 'beyond',
+        isFree: false,
+        recurring: false,
+        days: [31],
+        dateLabel: 'Thu, Dec 31, 2026',
+        time: 'Standard daytime–evening operating hours (no overnight NYE party)',
+        startHour: 9, startMin: 0, endHour: 21, endMin: 0,
+        location: 'Tokyo Disneyland & Tokyo DisneySea (Maihama, Urayasu)',
+        description: 'Reminder: Neither park holds an overnight “New Year’s Eve” countdown event on Dec 31. Both operate normal hours before transitioning to the New Year celebration starting Jan 1, 2027.',
+        url: 'https://www.tokyodisneyresort.jp/en/'
+      },
+    ];
+
+    const state = {
+      view: 'calendar',
+      category: 'all',
+      area: 'all',
+      freeOnly: false,
+      showRecurring: true,
+      selectedDay: TODAY_DAY,
+    };
+
+    function matchesFilters(ev) {
+      if (state.category !== 'all' && ev.category !== state.category) return false;
+      if (state.area !== 'all' && ev.area !== state.area) return false;
+      if (state.freeOnly && ev.isFree === false) return false;
+      if (!state.showRecurring && ev.recurring) return false;
+      return true;
+    }
+
+    function getEventsForDay(day) {
+      return EVENTS.filter(ev => ev.days.includes(day) && matchesFilters(ev));
+    }
+
+    function formatDateFull(day) {
+      const d = new Date(YEAR, MONTH, day);
+      return d.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' });
+    }
+
+    function pad2(n) {
+      return String(n).padStart(2, '0');
+    }
+
+    function escapeICS(str) {
+      return String(str || '')
+        .replace(/\\/g, '\\\\')
+        .replace(/;/g, '\\;')
+        .replace(/,/g, '\\,')
+        .replace(/\n/g, '\\n');
+    }
+
+    function buildICSForEvent(ev, day) {
+      const d = day || ev.days[0];
+      const sh = pad2(ev.startHour ?? 18);
+      const sm = pad2(ev.startMin ?? 0);
+      const eh = ev.endHour === 24 ? '23' : pad2(ev.endHour ?? 21);
+      const em = ev.endHour === 24 ? '59' : pad2(ev.endMin ?? 0);
+      const dtStart = `${YEAR}${pad2(MONTH + 1)}${pad2(d)}T${sh}${sm}00`;
+      const dtEnd   = `${YEAR}${pad2(MONTH + 1)}${pad2(d)}T${eh}${em}00`;
+      return [
+        'BEGIN:VEVENT',
+        `UID:${ev.id}-${d}@tokyo-calendar-2026`,
+        `DTSTAMP:20261201T000000Z`,
+        `DTSTART;TZID=Asia/Tokyo:${dtStart}`,
+        `DTEND;TZID=Asia/Tokyo:${dtEnd}`,
+        `SUMMARY:${escapeICS(ev.title)}`,
+        `LOCATION:${escapeICS(ev.location)}`,
+        `DESCRIPTION:${escapeICS(ev.description + (ev.url ? '\n' + ev.url : ''))}`,
+        'END:VEVENT'
+      ].join('\r\n');
+    }
+
+    function downloadICS(filename, vevents) {
+      const ics = [
+        'BEGIN:VCALENDAR',
+        'VERSION:2.0',
+        'PRODID:-//Tokyo Calendar 2026//EN',
+        'CALSCALE:GREGORIAN',
+        'X-WR-CALNAME:Tokyo Events — December 2026',
+        'X-WR-TIMEZONE:Asia/Tokyo',
+        ...vevents,
+        'END:VCALENDAR'
+      ].join('\r\n');
+
+      const blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }
+
+    function renderControls() {
+      const calActive = state.view === 'calendar';
+      const btnCal = document.getElementById('btnViewCal');
+      const btnAg = document.getElementById('btnViewAgenda');
+      btnCal.className = `px-3 py-1.5 rounded-md font-medium transition-colors cursor-pointer ${
+        calActive ? 'bg-[var(--primary)] text-[var(--primary-foreground)]' : 'text-[var(--muted-foreground)] hover:text-[var(--foreground)]'
+      }`;
+      btnAg.className = `px-3 py-1.5 rounded-md font-medium transition-colors cursor-pointer ${
+        !calActive ? 'bg-[var(--primary)] text-[var(--primary-foreground)]' : 'text-[var(--muted-foreground)] hover:text-[var(--foreground)]'
+      }`;
+
+      document.getElementById('calendarView').classList.toggle('hidden', !calActive);
+      document.getElementById('agendaView').classList.toggle('hidden', calActive);
+
+      document.querySelectorAll('.cat-btn').forEach(btn => {
+        const active = btn.dataset.cat === state.category;
+        btn.className = `cat-btn px-3 py-1.5 rounded-full border font-medium transition-colors cursor-pointer inline-flex items-center gap-1.5 ${
+          active
+            ? 'bg-[var(--primary)] text-[var(--primary-foreground)] border-[var(--primary)]'
+            : 'bg-[var(--content)] text-[var(--foreground)] border-[var(--border)] hover:bg-[var(--secondary)]'
+        }`;
+      });
+
+      document.querySelectorAll('.area-btn').forEach(btn => {
+        const active = btn.dataset.area === state.area;
+        btn.className = `area-btn px-2.5 py-1 rounded-md font-medium transition-colors cursor-pointer ${
+          active
+            ? 'bg-[var(--primary)] text-[var(--primary-foreground)]'
+            : 'text-[var(--muted-foreground)] hover:text-[var(--foreground)]'
+        }`;
+      });
+    }
+
+    function renderGrid() {
+      const grid = document.getElementById('daysGrid');
+      grid.innerHTML = '';
+
+      const firstWeekday = new Date(YEAR, MONTH, 1).getDay();
+      const daysInMonth = new Date(YEAR, MONTH + 1, 0).getDate();
+      const totalCells = Math.ceil((firstWeekday + daysInMonth) / 7) * 7;
+
+      for (let i = 0; i < totalCells; i++) {
+        const day = i - firstWeekday + 1;
+        const cell = document.createElement('button');
+        cell.type = 'button';
+
+        if (day < 1 || day > daysInMonth) {
+          cell.className = 'cal-cell bg-[var(--content)] opacity-50 p-1.5 text-left cursor-default';
+          cell.disabled = true;
+          grid.appendChild(cell);
+          continue;
+        }
+
+        const dayEvents = getEventsForDay(day);
+        const isToday = day === TODAY_DAY;
+        const isSelected = day === state.selectedDay;
+        const isPast = day < TODAY_DAY;
+
+        cell.className = `cal-cell p-1.5 sm:p-2 text-left flex flex-col justify-between transition-colors cursor-pointer focus:outline-none ${
+          isSelected
+            ? 'bg-[var(--secondary)] ring-2 ring-inset ring-[var(--primary)]'
+            : 'bg-[var(--card)] hover:bg-[var(--content)]'
+        } ${isPast && !isSelected ? 'opacity-65' : ''}`;
+
+        const top = document.createElement('div');
+        top.className = 'flex items-center justify-between gap-1 w-full';
+
+        const num = document.createElement('span');
+        num.className = `text-xs font-semibold inline-flex items-center justify-center w-6 h-6 rounded-full ${
+          isToday
+            ? 'bg-[var(--primary)] text-[var(--primary-foreground)]'
+            : 'text-[var(--foreground)]'
+        }`;
+        num.textContent = day;
+        top.appendChild(num);
+
+        if (dayEvents.some(e => !e.recurring)) {
+          const star = document.createElement('span');
+          star.className = 'text-xs font-semibold text-[var(--accent)] hidden sm:inline';
+          star.title = 'Special date event';
+          star.textContent = '★';
+          top.appendChild(star);
+        }
+        cell.appendChild(top);
+
+        const evWrap = document.createElement('div');
+        evWrap.className = 'mt-1 w-full';
+
+        // Mobile dots
+        const dots = document.createElement('div');
+        dots.className = 'flex sm:hidden flex-wrap gap-1 mt-1';
+        dayEvents.slice(0, 4).forEach(ev => {
+          const d = document.createElement('span');
+          d.className = `w-2 h-2 rounded-full ${CAT_META[ev.category].dot}`;
+          dots.appendChild(d);
+        });
+        evWrap.appendChild(dots);
+
+        // Desktop compact badges
+        const sorted = [...dayEvents].sort(sortFreeFirst);
+        const list = document.createElement('div');
+        list.className = 'hidden sm:flex flex-col gap-1';
+        sorted.slice(0, 2).forEach(ev => {
+          const pill = document.createElement('div');
+          pill.className = `text-xs leading-tight px-1.5 py-0.5 rounded truncate text-[var(--foreground)] ${CAT_META[ev.category].badge}`;
+          pill.textContent = ev.short || ev.title;
+          list.appendChild(pill);
+        });
+        if (sorted.length > 2) {
+          const more = document.createElement('div');
+          more.className = 'text-xs text-[var(--muted-foreground)] px-1';
+          more.textContent = `+${sorted.length - 2} more`;
+          list.appendChild(more);
+        }
+        evWrap.appendChild(list);
+
+        cell.appendChild(evWrap);
+        cell.addEventListener('click', () => {
+          state.selectedDay = day;
+          renderGrid();
+          renderDayDetail();
+        });
+
+        grid.appendChild(cell);
+      }
+    }
+
+    function createEventCard(ev, specificDay) {
+      const card = document.createElement('div');
+      card.className = `rounded-lg p-3 border border-[var(--border)] ${CAT_META[ev.category].badge} space-y-2`;
+
+      const header = document.createElement('div');
+      header.className = 'flex items-start justify-between gap-2';
+
+      const title = document.createElement('h3');
+      title.className = 'text-sm font-semibold text-[var(--foreground)] leading-snug';
+      title.textContent = ev.title;
+      header.appendChild(title);
+
+      const badge = document.createElement('span');
+      badge.className = 'shrink-0 px-2 py-0.5 rounded-full text-xs font-medium bg-[var(--card)] text-[var(--foreground)] border border-[var(--border)]';
+      badge.textContent = ev.recurring ? 'Daily' : 'Special';
+      header.appendChild(badge);
+      card.appendChild(header);
+
+      const meta = document.createElement('div');
+      meta.className = 'text-xs text-[var(--muted-foreground)] space-y-1';
+      meta.innerHTML = `
+        <div><strong class="text-[var(--foreground)] font-medium">When:</strong> ${ev.time}</div>
+        <div><strong class="text-[var(--foreground)] font-medium">Where:</strong> ${ev.location}</div>
+      `;
+      card.appendChild(meta);
+
+      const desc = document.createElement('p');
+      desc.className = 'text-xs text-[var(--foreground)] leading-relaxed';
+      desc.textContent = ev.description;
+      card.appendChild(desc);
+
+      const actions = document.createElement('div');
+      actions.className = 'flex flex-wrap items-center justify-between gap-2 pt-1';
+
+      const priceLabel = ev.isFree === false ? 'Ticketed' : 'Free';
+      const areaLabel = ev.area === 'central' ? 'Shibuya/Shinjuku' : 'Tokyo';
+      const catTag = document.createElement('span');
+      catTag.className = 'inline-flex items-center gap-1.5 text-xs text-[var(--muted-foreground)]';
+      catTag.innerHTML = `<span class="w-2 h-2 rounded-full ${CAT_META[ev.category].dot}"></span>${CAT_META[ev.category].label} · ${areaLabel} · <strong class="text-[var(--foreground)] font-medium">${priceLabel}</strong>`;
+      actions.appendChild(catTag);
+
+      const rightBtns = document.createElement('div');
+      rightBtns.className = 'flex items-center gap-1.5';
+
+      if (ev.url) {
+        const link = document.createElement('a');
+        link.href = ev.url;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        link.className = 'px-2 py-1 rounded-md text-xs font-medium text-[var(--link)] hover:underline';
+        link.textContent = 'Info ↗';
+        rightBtns.appendChild(link);
+      }
+
+      const addBtn = document.createElement('button');
+      addBtn.type = 'button';
+      addBtn.className = 'px-2.5 py-1 rounded-md text-xs font-medium bg-[var(--card)] text-[var(--foreground)] border border-[var(--border)] hover:bg-[var(--secondary)] transition-colors cursor-pointer';
+      addBtn.textContent = '+ Add .ics';
+      addBtn.addEventListener('click', () => {
+        downloadICS(`${ev.id}-dec-${specificDay || ev.days[0]}.ics`, [buildICSForEvent(ev, specificDay)]);
+      });
+      rightBtns.appendChild(addBtn);
+
+      actions.appendChild(rightBtns);
+      card.appendChild(actions);
+      return card;
+    }
+
+    function renderDayDetail() {
+      const day = state.selectedDay;
+      document.getElementById('selectedDateLabel').textContent = formatDateFull(day);
+      document.getElementById('todayBadge').classList.toggle('hidden', day !== TODAY_DAY);
+
+      const dayEvents = getEventsForDay(day);
+      const sorted = [...dayEvents].sort(sortFreeFirst);
+      const sub = document.getElementById('selectedDateSub');
+      sub.textContent = sorted.length === 0
+        ? 'No matching events scheduled'
+        : `${sorted.length} event${sorted.length === 1 ? '' : 's'} scheduled`;
+
+      const list = document.getElementById('dayEventsList');
+      list.innerHTML = '';
+
+      if (day === 31) {
+        const note = document.createElement('div');
+        note.className = 'col-span-full text-xs p-3 rounded-lg bg-[var(--content)] border border-[var(--border)] text-[var(--muted-foreground)]';
+        note.textContent = 'Tip (Ōmisoka): Many Tokyo Metro & JR lines run special overnight service on Dec 31 into Jan 1 for temple visits. Most major Christmas markets closed Dec 25.';
+        list.appendChild(note);
+      }
+
+      if (sorted.length === 0) {
+        const empty = document.createElement('div');
+        empty.className = 'col-span-full text-xs p-4 rounded-lg bg-[var(--content)] border border-[var(--border)] text-[var(--muted-foreground)] text-center';
+        empty.textContent = state.showRecurring
+          ? 'No events match your current filters on this date.'
+          : 'No one-off special events on this date. Enable "Show daily recurring" to view illuminations and markets.';
+        list.appendChild(empty);
+      } else {
+        sorted.forEach(ev => list.appendChild(createEventCard(ev, day)));
+      }
+
+      // Quick jump buttons
+      const qWrap = document.getElementById('quickDates');
+      qWrap.innerHTML = '';
+      SPECIAL_DAYS.forEach(item => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        const active = item.day === state.selectedDay;
+        b.className = `px-2 py-1 rounded-md border transition-colors cursor-pointer ${
+          active
+            ? 'bg-[var(--primary)] text-[var(--primary-foreground)] border-[var(--primary)]'
+            : 'bg-[var(--content)] text-[var(--foreground)] border-[var(--border)] hover:bg-[var(--secondary)]'
+        }`;
+        b.textContent = item.label;
+        b.addEventListener('click', () => {
+          state.selectedDay = item.day;
+          renderGrid();
+          renderDayDetail();
+        });
+        qWrap.appendChild(b);
+      });
+    }
+
+    function renderAgenda() {
+      const list = document.getElementById('agendaList');
+      list.innerHTML = '';
+
+      const filtered = EVENTS.filter(ev => matchesFilters(ev));
+      document.getElementById('agendaCount').textContent = `${filtered.length} program${filtered.length === 1 ? '' : 's'}`;
+
+      if (filtered.length === 0) {
+        const empty = document.createElement('div');
+        empty.className = 'col-span-full text-xs p-4 rounded-lg bg-[var(--content)] border border-[var(--border)] text-[var(--muted-foreground)] text-center';
+        empty.textContent = 'No events match your current filters.';
+        list.appendChild(empty);
+        return;
+      }
+
+      const ordered = [...filtered].sort((a, b) => {
+        const aPaid = a.isFree === false ? 1 : 0;
+        const bPaid = b.isFree === false ? 1 : 0;
+        if (aPaid !== bPaid) return aPaid - bPaid;
+        if (a.recurring !== b.recurring) return a.recurring ? -1 : 1;
+        return a.days[0] - b.days[0];
+      });
+
+      ordered.forEach(ev => {
+        const row = document.createElement('div');
+        row.className = `rounded-lg p-3.5 border border-[var(--border)] ${CAT_META[ev.category].badge} flex flex-col sm:flex-row sm:items-center justify-between gap-3`;
+
+        const left = document.createElement('div');
+        left.className = 'space-y-1 min-w-0';
+
+        const topLine = document.createElement('div');
+        topLine.className = 'flex flex-wrap items-center gap-2';
+        const areaBadge = ev.area === 'central' ? 'Shibuya/Shinjuku' : 'Beyond Center';
+        topLine.innerHTML = `
+          <span class="text-xs font-semibold text-[var(--primary)]">${ev.dateLabel}</span>
+          <span class="text-xs text-[var(--muted-foreground)]">· ${ev.time}</span>
+          <span class="px-2 py-0.5 rounded-full text-xs font-medium bg-[var(--card)] text-[var(--foreground)] border border-[var(--border)]">${areaBadge}</span>
+          <span class="px-2 py-0.5 rounded-full text-xs font-medium bg-[var(--card)] text-[var(--foreground)] border border-[var(--border)]">${ev.isFree === false ? 'Ticketed' : 'Free'}</span>
+        `;
+        left.appendChild(topLine);
+
+        const title = document.createElement('h3');
+        title.className = 'text-sm font-semibold text-[var(--foreground)]';
+        title.textContent = ev.title;
+        left.appendChild(title);
+
+        const loc = document.createElement('div');
+        loc.className = 'text-xs text-[var(--muted-foreground)]';
+        loc.textContent = `${ev.location} — ${ev.description}`;
+        left.appendChild(loc);
+
+        row.appendChild(left);
+
+        const right = document.createElement('div');
+        right.className = 'flex items-center gap-2 shrink-0';
+
+        const addBtn = document.createElement('button');
+        addBtn.type = 'button';
+        addBtn.className = 'px-3 py-1.5 rounded-md text-xs font-medium bg-[var(--card)] text-[var(--foreground)] border border-[var(--border)] hover:bg-[var(--secondary)] transition-colors cursor-pointer';
+        addBtn.textContent = '+ Add .ics';
+        addBtn.addEventListener('click', () => {
+          downloadICS(`${ev.id}.ics`, [buildICSForEvent(ev, ev.recurring ? TODAY_DAY : ev.days[0])]);
+        });
+        right.appendChild(addBtn);
+
+        row.appendChild(right);
+        list.appendChild(row);
+      });
+    }
+
+    function renderAll() {
+      renderControls();
+      renderGrid();
+      renderDayDetail();
+      renderAgenda();
+    }
+
+    // Bindings
+    document.getElementById('btnViewCal').addEventListener('click', () => {
+      state.view = 'calendar';
+      renderControls();
+    });
+    document.getElementById('btnViewAgenda').addEventListener('click', () => {
+      state.view = 'agenda';
+      renderControls();
+    });
+
+    document.querySelectorAll('.cat-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.category = btn.dataset.cat;
+        renderAll();
+      });
+    });
+
+    document.querySelectorAll('.area-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.area = btn.dataset.area;
+        renderAll();
+      });
+    });
+
+    document.getElementById('toggleRecurring').addEventListener('change', (e) => {
+      state.showRecurring = e.target.checked;
+      renderAll();
+    });
+
+    document.getElementById('toggleFreeOnly').addEventListener('change', (e) => {
+      state.freeOnly = e.target.checked;
+      renderAll();
+    });
+
+    document.getElementById('btnToday').addEventListener('click', () => {
+      state.selectedDay = TODAY_DAY;
+      state.view = 'calendar';
+      renderAll();
+    });
+
+    document.getElementById('btnExportAll').addEventListener('click', () => {
+      const vevents = [];
+      EVENTS.forEach(ev => {
+        if (ev.recurring) {
+          vevents.push(buildICSForEvent(ev, TODAY_DAY));
+        } else {
+          ev.days.forEach(d => vevents.push(buildICSForEvent(ev, d)));
+        }
+      });
+      downloadICS('tokyo-events-dec-2026.ics', vevents);
+    });
+
+    document.getElementById('btnToday').textContent = `Jump to Dec ${TODAY_DAY} (Today)`;
+    renderAll();
+  </script>
+</body>
+</html>
